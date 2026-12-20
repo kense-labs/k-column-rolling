@@ -1,0 +1,8 @@
+{
+  "scope": "移动窗口滑动聚合内核，按窗口大小 win 与最小观测数 min_periods 计算尾窗总和，不足 min_periods 标记为空输出。",
+  "domain": "窗口大小 0..4、min_periods 0..4 与 4 元素列共 32 组移动窗口计算。",
+  "mutant": [
+    "        if count >= min_periods {",
+    "        if count > min_periods {"
+  ]
+}
