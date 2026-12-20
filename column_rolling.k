@@ -1,7 +1,7 @@
 namespace column_rolling;
 
 import std;
-import .internal.core;
+import .internal.column_rolling_core;
 
 struct RollingReport {
     ok:            bool = false,
@@ -22,7 +22,7 @@ fn slide_window(vals: const i64[:], n: i64, win: i64, min_periods: i64) -> Rolli
     var valid_w: i64 = 0;
     var last_s:  i64 = 0;
     for i in 0..n {
-        let s = core::window_start(i, win);
+        let s = column_rolling_core::window_start(i, win);
         let count = i - s + 1;
         if count >= min_periods {
             var sum: i64 = 0;

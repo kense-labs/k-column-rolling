@@ -1,4 +1,4 @@
-namespace core;
+namespace column_rolling_core;
 
 import std;
 
